@@ -1,0 +1,12 @@
+# Cocos 自动生成的大文件，不上传
+.vs/
+Debug/
+Release/
+*.pdb
+*.pch
+*.obj
+*.lib
+*.exe
+proj.win32/Debug.win32/
+cocos2d/cocos/2d/Debug.win32/
+
